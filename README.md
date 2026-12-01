@@ -12,7 +12,7 @@ This isn't just a "looking for work" profile, though I am open to new roles. I'm
  
 **[Steven Wright Thinks It's Wrong Only One Company Makes This Game](https://github.com/mctworks/SWTIWOOCMTG)** *(aka SWTIWOOCMTG)* — a from-scratch, native desktop reimagining of the classic property-trading board game, built in C# with Blazor and Photino. Reworked systems, an anti-capitalist streak, and a bunch of inside jokes only funny to Electric Six or Ween fans. Early and rough, but the core loop is playable. Read the full pitch in the repo.
  
-**[Studio Anni](https://github.com/mctworks/studio-anni)** — the site I've maintained since 2017 for Atlanta-area artist (and wife) Anni Thompson, built on PHP/MySQL with a custom inventory and checkout system. Live at [studioanni.com](https://studioanni.com), with a case study on my [portfolio](https://mct630.com/portfolio/studio-anni). A [new version](https://github.com/mctworks/studio-anni-v2) aimed at correcting a lot of rough edges of the original project is in the earliest planning stages.
+**[Studio Anni](https://github.com/mctworks/studio-anni-v2)** — Website and store for Atlanta-area artist (and wife) Anni Thompson that originally launched in 2017, this version of the website was launched in November 2026. Case study for this can be found on my [portfolio](https://mct630.com/portfolio/studio-anni). 
  
 ## Find me around
  
